@@ -1,4 +1,4 @@
-The expected dates for updating the ground truth (GSR) to this repository are listed below.  There may be minor variations based on availability of data from the GSR team and external factors such as US holidays or weather events.
+The expected dates for updating the ground truth (GSR) to this repository are listed below.  There may be minor variations based on availability of data from the GSR team and external factors such as US holidays or weather events.  Please note that there is a lag of 24 to 10 days in publishing the coded events.  Also please note that Baserate Warnings will be released prospectively as a GSR is released.  Baserate warnings will cover a period for which there is not yet a GSR and will be based only on the released GSR.
 
 ## 9/14/18:
 
